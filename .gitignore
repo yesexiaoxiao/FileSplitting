@@ -1,0 +1,19 @@
+# Build results
+bin/
+obj/
+publish/
+publish-aot/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Trae local files
+.trae/
+
+# OS files
+Thumbs.db
+Desktop.ini
